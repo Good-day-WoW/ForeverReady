@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: ForeverReady
+## Notes: Ready-check traffic light for durability, enchants, reagents, consumables and buffs (WoW Forever)
+## Notes-ruRU: Светофор готовности: прочность, чарки, реагенты, расходники и баффы (WoW Forever)
+## Author: Good_day_WoW (Хорошего Дня)
+## Version: 2.0
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## SavedVariables: ForeverReadyDB
+
+Core.lua
